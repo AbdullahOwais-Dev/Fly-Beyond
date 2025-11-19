@@ -1,0 +1,35 @@
+# Environment files with sensitive data
+.env
+.env.local
+.env.production
+config.local.js
+
+# Node modules (if using Node.js for backend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Build outputs (if applicable)
+dist/
+build/
+
+# Sensitive data files
+**/secrets.*
+**/credentials.*
+**/*-secret.*
